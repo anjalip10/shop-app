@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "price": 49,
+    "image": "../../public/images/products/headphone (Small).jpg",
+    "category": "Electronics",
+    "subcategory": "Accessories"
+  },
+  {
+    "id": 2,
+    "name": "Smart Watch",
+    "price": 199,
+    "image": "../../public/images/products/smartwatch (Small).jpg",
+    "category": "Electronics",
+    "subcategory": "Wearables"
+  },
+  {
+    "id": 3,
+    "name": "Running Shoes",
+    "price": 99,
+    "image": "../../public/images/products/run_shoes (Small).jpg",
+    "category": "Fashion",
+    "subcategory": "Footwear"
+  },
+  {
+    "id": 4,
+    "name": "Jacket",
+    "price": 149,
+    "image": "../../public/images/products/jacket (Small).jpg",
+    "category": "Fashion",
+    "subcategory": "Clothing"
+  },
+  {
+    "id": 5,
+    "name": "Sunglasses",
+    "price": 79,
+    "image": "../../public/images/products/sunglasses (Small).jpg",
+    "category": "Fashion",
+    "subcategory": "Accessories"
+  },
+  {
+    "id": 6,
+    "name": "Socks",
+    "price": 29,
+    "image": "../../public/images/products/socks (Small).jpg",
+    "category": "Fashion",
+    "subcategory": "Clothing"
+  },
+  {
+    "id": 7,
+    "name": "Bluetooth Speaker",
+    "price": 89,
+    "image": "../../public/images/products/bluetooth_speaker (Small).jpg",
+    "category": "Electronics",
+    "subcategory": "Audio"
+  },
+  {
+    "id": 8,
+    "name": "Gaming Mouse",
+    "price": 59,
+    "image": "../../public/images/products/gaming_mouse (Small).jpg",
+    "category": "Electronics",
+    "subcategory": "Computer Accessories"
+  },
+  {
+    "id": 9,
+    "name": "Mechanical Keyboard",
+    "price": 129,
+    "image": "../../public/images/products/mechanical_keyboard (Small).jpg",
+    "category": "Electronics",
+    "subcategory": "Computer Accessories"
+  },
+  {
+    "id": 10,
+    "name": "Laptop Backpack",
+    "price": 69,
+    "image": "../../public/images/products/laptop_bag (Small).jpg",
+    "category": "Fashion",
+    "subcategory": "Bags"
+  },
+  {
+    "id": 11,
+    "name": "Leather Wallet",
+    "price": 39,
+    "image": "../../public/images/products/wallet (Small).jpg",
+    "category": "Fashion",
+    "subcategory": "Accessories"
+  },
+  {
+    "id": 12,
+    "name": "Cotton T-Shirt",
+    "price": 24,
+    "image": "../../public/images/products/tshirt (Small).jpg",
+    "category": "Fashion",
+    "subcategory": "Clothing"
+  },
+  {
+    "id": 13,
+    "name": "Jeans",
+    "price": 59,
+    "image": "../../public/images/products/jeans (Small).jpg",
+    "category": "Fashion",
+    "subcategory": "Clothing"
+  },
+  {
+    "id": 14,
+    "name": "Sneakers",
+    "price": 119,
+    "image": "../../public/images/products/sneakers (Small).jpg",
+    "category": "Fashion",
+    "subcategory": "Footwear"
+  },
+  {
+    "id": 15,
+    "name": "Coffee Maker",
+    "price": 99,
+    "image": "../../public/images/products/coffee_maker (Small).jpg",
+    "category": "Home & Kitchen",
+    "subcategory": "Appliances"
+  },
+  {
+    "id": 16,
+    "name": "Air Fryer",
+    "price": 149,
+    "image": "../../public/images/products/air_fryer (Small).jpg",
+    "category": "Home & Kitchen",
+    "subcategory": "Appliances"
+  },
+  {
+    "id": 17,
+    "name": "Cookware Set",
+    "price": 179,
+    "image": "../../public/images/products/cookware_set (Small).jpg",
+    "category": "Home & Kitchen",
+    "subcategory": "Kitchenware"
+  },
+  {
+    "id": 18,
+    "name": "Desk Lamp",
+    "price": 35,
+    "image": "../../public/images/products/lamp (Small).jpg",
+    "category": "Home & Kitchen",
+    "subcategory": "Lighting"
+  },
+  {
+    "id": 19,
+    "name": "Office Chair",
+    "price": 249,
+    "image": "../../public/images/products/office_chair (Small).jpg",
+    "category": "Furniture",
+    "subcategory": "Office"
+  },
+  {
+    "id": 20,
+    "name": "Study Desk",
+    "price": 299,
+    "image": "../../public/images/products/study_desk (Small).jpg",
+    "category": "Furniture",
+    "subcategory": "Office"
+  },
+  {
+    "id": 21,
+    "name": "Yoga Mat",
+    "price": 39,
+    "image": "../../public/images/products/yoga_mat (Small).jpg",
+    "category": "Sports",
+    "subcategory": "Fitness"
+  },
+  {
+    "id": 22,
+    "name": "Dumbbell Set",
+    "price": 129,
+    "image": "../../public/images/products/dumbell_set (Small).jpg",
+    "category": "Sports",
+    "subcategory": "Fitness"
+  },
+  {
+    "id": 23,
+    "name": "Football",
+    "price": 35,
+    "image": "../../public/images/products/football (Small).jpg",
+    "category": "Sports",
+    "subcategory": "Outdoor"
+  },
+  {
+    "id": 24,
+    "name": "Mountain Bike Helmet",
+    "price": 89,
+    "image": "../../public/images/products/helmet (Small).jpg",
+    "category": "Sports",
+    "subcategory": "Cycling"
+  },
+  {
+    "id": 25,
+    "name": "Novel Collection",
+    "price": 49,
+    "image": "../../public/images/products/novel (Small).jpg",
+    "category": "Books",
+    "subcategory": "Fiction"
+  },
+  {
+    "id": 26,
+    "name": "JavaScript Guide",
+    "price": 59,
+    "image": "../../public/images/products/jsbook (Small).jpg",
+    "category": "Books",
+    "subcategory": "Programming"
+  },
+  {
+    "id": 27,
+    "name": "Toy Car",
+    "price": 19,
+    "image": "../../public/images/products/toy_car (Small).jpg",
+    "category": "Toys",
+    "subcategory": "Vehicles"
+  },
+  {
+    "id": 28,
+    "name": "Building Blocks Set",
+    "price": 49,
+    "image": "../../public/images/products/legos (Small).jpg",
+    "category": "Toys",
+    "subcategory": "Educational"
+  },
+  {
+    "id": 29,
+    "name": "Face Wash",
+    "price": 15,
+    "image": "../../public/images/products/facewash (Small).jpg",
+    "category": "Beauty",
+    "subcategory": "Skincare"
+  },
+  {
+    "id": 30,
+    "name": "Perfume",
+    "price": 89,
+    "image": "../../public/images/products/perfume (Small).jpg",
+    "category": "Beauty",
+    "subcategory": "Fragrance"
+  }
+]

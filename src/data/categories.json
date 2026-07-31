@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "title": "Electronics",
+        "description": "Shop the latest gadgets and devices.",
+        "image": "../../public/images/categories/electronics (Small).jpg"
+    },
+    {
+        "id": 2,
+        "title": "Fashion",
+        "description": "Discover stylish clothing, shoes, and accessories.",
+        "image": "../../public/images/categories/fashion (Small).jpg"
+    },
+    {
+        "id": 3,
+        "title": "Home & Kitchen",
+        "description": "Find useful home essentials and kitchen must-haves.",
+        "image": "../../public/images/categories/kitchen (Small).jpg"
+    },
+    {
+        "id": 4,
+        "title": "Furniture",
+        "description": "Explore comfortable and modern furniture pieces.",
+        "image": "../../public/images/categories/furniture (Small).jpg"
+    },
+    {
+        "id": 5,
+        "title": "Sports",
+        "description": "Shop gear for fitness, training, and outdoor fun.",
+        "image": "../../public/images/categories/sports (Small).jpg"
+    },
+    {
+        "id": 6,
+        "title": "Books",
+        "description": "Browse bestsellers, novels, and educational reads.",
+        "image": "../../public/images/categories/books (Small).jpg"
+    },
+    {
+        "id": 7,
+        "title": "Toys",
+        "description": "Find fun and educational toys for every age.",
+        "image": "../../public/images/categories/toys (Small).jpg"
+    },
+    {
+        "id": 8,
+        "title": "Beauty",
+        "description": "Discover skincare, makeup, and personal care essentials.",
+        "image": "../../public/images/categories/beauty (Small).jpg"
+    }
+]
