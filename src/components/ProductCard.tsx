@@ -1,7 +1,20 @@
+type Product = {
+    id: number;
+    name: string;
+    price: number;
+    image: string;
+    category: string;
+};
+
+type ProductCardProps = {
+    product: Product;
+    addToCart: (product: Product) => void;
+};
+
 export default function ProductCard({
     product,
     addToCart
-}) {
+}: ProductCardProps) {
     return (
         <div className="product-card">
             <img

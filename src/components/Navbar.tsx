@@ -2,11 +2,13 @@
 import { useState } from "react";
 import { IoIosCart } from "react-icons/io";
 import { RxHamburgerMenu } from "react-icons/rx";
-
 import { Link } from "react-router-dom";
 
+type NavbarProps = {
+    cartCount: number;
+};
 
-export default function Navbar({ cartCount }) {
+export default function Navbar({ cartCount }: NavbarProps) {
     const [menuOpen, setMenuOpen] = useState(false);
 
     return (

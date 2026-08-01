@@ -1,20 +1,22 @@
 import { useState } from "react";
 import { Routes, Route, useLocation } from "react-router-dom";
 
-import Navbar from "./components/Navbar";
-import Home from "./components/home"
-import Products from "./components/Products";
-import Cart from "./components/Cart";
-import About from "./components/About";
-import CategoryPage from "./components/CategoryPage";
+import Navbar from "./components/Navbar.tsx";
+import Home from "./components/home.tsx"
+import Products from "./components/Products.tsx";
+import Cart from "./components/Cart.tsx";
+import About from "./components/About.tsx";
+import CategoryPage from "./components/CategoryPage.tsx";
 import productItems from "./data/products.json";
+import "./style.css";
+import type { Product, CartItem } from "./types/types.ts";
 
 export default function App() {
 
     const location = useLocation();
-    const [cart, setCart] = useState([]);
+    const [cart, setCart] = useState<CartItem[]>([]);
 
-    function addToCart(product) {
+    function addToCart(product: Product) {
         setCart((prevCart) => {
             const existingItem = prevCart.find((item) => item.id === product.id);
 
@@ -30,7 +32,7 @@ export default function App() {
         });
     }
 
-    function deleteFromCart(id) {
+    function deleteFromCart(id: number) {
         setCart((prevCart) =>
             prevCart.flatMap((item) => {
                 if (item.id !== id) return [item];
@@ -54,9 +56,17 @@ export default function App() {
                 <Routes>
                     <Route path="/" element={<Home />} />
                     <Route path="/home" element={<Home />} />
-                    <Route path="/products" element={<Products items={productItems} addToCart={addToCart} />} />
+                    <Route path="/products" element={
+                        <Products
+                            items={productItems}
+                            addToCart={addToCart} />} />
                     <Route path="/about" element={<About />} />
-                    <Route path="/category/:id" element={<CategoryPage addToCart={addToCart} cart={cart} deleteFromCart={deleteFromCart} />} />
+                    <Route path="/category/:id"
+                        element={
+                            <CategoryPage
+                                addToCart={addToCart}
+                                cart={cart}
+                                deleteFromCart={deleteFromCart} />} />
                 </Routes>
 
                 {location.pathname.toLocaleLowerCase() === "/products" && (
@@ -65,8 +75,6 @@ export default function App() {
                         deleteFromCart={deleteFromCart}
                     />
                 )}
-
-
 
             </main>
 

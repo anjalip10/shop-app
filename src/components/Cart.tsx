@@ -1,4 +1,16 @@
-export default function Cart({ items, deleteFromCart }) {
+type CartItem = {
+    id: number;
+    name: string;
+    price: number;
+    quantity: number;
+};
+
+type CartProps = {
+    items: CartItem[];
+    deleteFromCart: (id: number) => void;
+};
+
+export default function Cart({ items, deleteFromCart }: CartProps) {
     const total = items.reduce((sum, item) => sum + item.price * item.quantity, 0);
 
     return (

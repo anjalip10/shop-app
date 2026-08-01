@@ -3,8 +3,18 @@ import categories from "../data/categories.json";
 import productItems from "../data/products.json";
 import ProductCard from "./ProductCard";
 import Cart from "./Cart";
+import type { Product, CartItem } from "../types/types";
 
-export default function CategoryPage({ addToCart, cart, deleteFromCart }) {
+type CategoryPageProps = {
+    addToCart: (product: Product) => void;
+    cart: CartItem[];
+    deleteFromCart: (id: number) => void;
+};
+
+export default function CategoryPage({
+    addToCart,
+    cart,
+    deleteFromCart }: CategoryPageProps) {
     const { id } = useParams();
     const category = categories.find((item) => item.id === Number(id));
 
