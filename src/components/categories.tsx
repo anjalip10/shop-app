@@ -1,6 +1,18 @@
 import { Link } from "react-router-dom";
 
-export default function Categories({ category }) {
+
+type Category = {
+    id: number;
+    title: string;
+    description: string;
+    image: string;
+};
+
+type CategoriesProps = {
+    category: Category;
+};
+
+export default function Categories({ category }: CategoriesProps) {
     return (
         <div className="category-card">
             <div className="category-media">
